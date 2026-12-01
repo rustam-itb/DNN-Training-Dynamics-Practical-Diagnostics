@@ -1,0 +1,7 @@
+{
+  "selection_rule": "minimum mean validation cross-entropy across three seeds",
+  "selected_config": "E2_lr_0001",
+  "selected_seed_for_confusion_matrix": 11,
+  "configuration_selected_without_test_data": true,
+  "protocol_sha256": "666740d0f6a850d62b1f6283482fbad76a42b6fe72f1aa7ff799e0bcc10493a0"
+}

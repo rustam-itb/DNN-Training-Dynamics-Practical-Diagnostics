@@ -1,0 +1,5 @@
+CODE AVAILABILITY — insert in Section 6.2 after publication only
+
+The Python/PyTorch notebook, the fixed training–validation split indices, experimental configurations, training and gradient-monitoring logs, evaluation summaries, and model checkpoints underlying the Fashion-MNIST case study are publicly available at [INSERT ACTUAL PUBLIC REPOSITORY URL]. The repository includes the recorded software environment, dataset checksums, and instructions for reproducing the experiments. The Fashion-MNIST images were obtained from their original public source and are not redistributed in the repository. The released version is archived at [INSERT VERIFIED DOI, IF AVAILABLE].
+
+Do not insert or retain the bracketed fields in the final submitted manuscript.

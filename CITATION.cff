@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these reproducibility materials, please cite the released repository/archive."
+title: "Deep Neural Networks: Training Dynamics and Practical Diagnostics — Fashion-MNIST Reproducibility Materials"
+type: software
+authors:
+  - family-names: Rustam
+  - given-names: Mahmoud
+    family-names: Alsakhnini
+  - given-names: Korhan
+    family-names: Cengiz
+  - given-names: Hassan
+    family-names: Alhuzali
+version: "1.0.0"

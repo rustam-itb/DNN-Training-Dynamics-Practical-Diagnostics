@@ -1,0 +1,11 @@
+class,train,validation,official_test
+T-shirt/top,4962,1038,1000
+Trouser,5033,967,1000
+Pullover,4984,1016,1000
+Dress,5015,985,1000
+Coat,4985,1015,1000
+Sandal,5029,971,1000
+Shirt,5002,998,1000
+Sneaker,4976,1024,1000
+Bag,5030,970,1000
+Ankle boot,4984,1016,1000

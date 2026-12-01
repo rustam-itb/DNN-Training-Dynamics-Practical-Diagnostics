@@ -1,0 +1,7 @@
+config_id,scenario,max_epochs,batch_size,learning_rate,dropout,weight_decay,early_stop,optimizer,seeds
+E1_baseline,E1 / E2-B / E3-A / E4-A,30,128,0.001,0.0,0.0,False,AdamW,"11,29,47"
+E2_lr_0001,E2-A,30,128,0.0001,0.0,0.0,False,AdamW,"11,29,47"
+E2_lr_001,E2-C,30,128,0.01,0.0,0.0,False,AdamW,"11,29,47"
+E3_dropout,E3-B,30,128,0.001,0.2,0.0,False,AdamW,"11,29,47"
+E3_weight_decay,E3-C,30,128,0.001,0.0,0.001,False,AdamW,"11,29,47"
+E4_early_stopping,E4-B,30,128,0.001,0.0,0.0,True,AdamW,"11,29,47"

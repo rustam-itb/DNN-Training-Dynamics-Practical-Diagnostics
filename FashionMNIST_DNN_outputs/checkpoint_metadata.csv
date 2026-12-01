@@ -1,0 +1,19 @@
+run_id,config_id,scenario,seed,status,failure_reason,epochs_completed,stopping_triggered,selected_epoch,best_val_epoch_observed,best_val_loss_observed,checkpoint_path,seconds_total
+E1_baseline_seed11,E1_baseline,E1 / E2-B / E3-A / E4-A,11,completed,,30,False,30,5,0.31783596954345705,FashionMNIST_DNN_outputs/checkpoints/E1_baseline_seed11.pt,27.54976887498924
+E1_baseline_seed29,E1_baseline,E1 / E2-B / E3-A / E4-A,29,completed,,30,False,30,13,0.3089981330871582,FashionMNIST_DNN_outputs/checkpoints/E1_baseline_seed29.pt,28.181309583989787
+E1_baseline_seed47,E1_baseline,E1 / E2-B / E3-A / E4-A,47,completed,,30,False,30,12,0.30793177795410154,FashionMNIST_DNN_outputs/checkpoints/E1_baseline_seed47.pt,28.390834082994843
+E2_lr_0001_seed11,E2_lr_0001,E2-A,11,completed,,30,False,30,27,0.2945367607116699,FashionMNIST_DNN_outputs/checkpoints/E2_lr_0001_seed11.pt,28.479215958999703
+E2_lr_0001_seed29,E2_lr_0001,E2-A,29,completed,,30,False,30,23,0.29958444900512693,FashionMNIST_DNN_outputs/checkpoints/E2_lr_0001_seed29.pt,28.367616207993706
+E2_lr_0001_seed47,E2_lr_0001,E2-A,47,completed,,30,False,30,27,0.2988655403137207,FashionMNIST_DNN_outputs/checkpoints/E2_lr_0001_seed47.pt,28.42788995799492
+E2_lr_001_seed11,E2_lr_001,E2-C,11,completed,,30,False,30,20,0.35555286712646483,FashionMNIST_DNN_outputs/checkpoints/E2_lr_001_seed11.pt,28.554588625003817
+E2_lr_001_seed29,E2_lr_001,E2-C,29,completed,,30,False,30,14,0.3784334190368652,FashionMNIST_DNN_outputs/checkpoints/E2_lr_001_seed29.pt,28.505521999992197
+E2_lr_001_seed47,E2_lr_001,E2-C,47,completed,,30,False,30,16,0.3686221870422363,FashionMNIST_DNN_outputs/checkpoints/E2_lr_001_seed47.pt,28.57858054099779
+E3_dropout_seed11,E3_dropout,E3-B,11,completed,,30,False,30,22,0.2940507400512695,FashionMNIST_DNN_outputs/checkpoints/E3_dropout_seed11.pt,28.754912457996397
+E3_dropout_seed29,E3_dropout,E3-B,29,completed,,30,False,30,18,0.29106394424438475,FashionMNIST_DNN_outputs/checkpoints/E3_dropout_seed29.pt,28.8207069170021
+E3_dropout_seed47,E3_dropout,E3-B,47,completed,,30,False,30,19,0.29438801345825194,FashionMNIST_DNN_outputs/checkpoints/E3_dropout_seed47.pt,28.7235828749981
+E3_weight_decay_seed11,E3_weight_decay,E3-C,11,completed,,30,False,30,10,0.31458024673461915,FashionMNIST_DNN_outputs/checkpoints/E3_weight_decay_seed11.pt,28.623943416998372
+E3_weight_decay_seed29,E3_weight_decay,E3-C,29,completed,,30,False,30,9,0.3026653648376465,FashionMNIST_DNN_outputs/checkpoints/E3_weight_decay_seed29.pt,28.659113707995857
+E3_weight_decay_seed47,E3_weight_decay,E3-C,47,completed,,30,False,30,8,0.31461418075561526,FashionMNIST_DNN_outputs/checkpoints/E3_weight_decay_seed47.pt,28.741317000007257
+E4_early_stopping_seed11,E4_early_stopping,E4-B,11,completed,,10,True,5,5,0.31783596954345705,FashionMNIST_DNN_outputs/checkpoints/E4_early_stopping_seed11.pt,9.466055041993968
+E4_early_stopping_seed29,E4_early_stopping,E4-B,29,completed,,18,True,13,13,0.3089981330871582,FashionMNIST_DNN_outputs/checkpoints/E4_early_stopping_seed29.pt,17.037444500005222
+E4_early_stopping_seed47,E4_early_stopping,E4-B,47,completed,,17,True,12,12,0.30793177795410154,FashionMNIST_DNN_outputs/checkpoints/E4_early_stopping_seed47.pt,16.092269333996228

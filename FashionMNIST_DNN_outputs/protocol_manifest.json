@@ -1,0 +1,81 @@
+{
+  "protocol_sha256": "666740d0f6a850d62b1f6283482fbad76a42b6fe72f1aa7ff799e0bcc10493a0",
+  "protocol": {
+    "version": "fashion_mnist_dnn_diagnostics_v1",
+    "run_mode": "full",
+    "data_checksums_sha256": {
+      "train-images-idx3-ubyte": "c59f468a2f672dc815687fe0f83887768d799fd8a3f3276145d20f83aa44d888",
+      "train-labels-idx1-ubyte": "bad3541b69d912435c50bb6ba87bec294ff4f6a2e1246121d8633921760443d9",
+      "t10k-images-idx3-ubyte": "5b4141f0afbad91edebe8549f8fcffe087ea10ca49f1dbef5c9a5cd8815ce37b",
+      "t10k-labels-idx1-ubyte": "0402a96d92fd2663957122ceb108a494c5af83dab82d92729df917d7dec38c34"
+    },
+    "split_seed": 2026,
+    "max_epochs": 30,
+    "batch_size": 128,
+    "seeds": [
+      11,
+      29,
+      47
+    ],
+    "gradient_log_every_batches": 20,
+    "architecture": [
+      784,
+      256,
+      128,
+      10
+    ],
+    "weight_init": "He hidden; Xavier output",
+    "early_stopping_patience": 5,
+    "early_stopping_min_delta": 0.0001,
+    "experiments": [
+      {
+        "config_id": "E1_baseline",
+        "scenario": "E1 / E2-B / E3-A / E4-A",
+        "learning_rate": 0.001,
+        "dropout": 0.0,
+        "weight_decay": 0.0,
+        "early_stop": false
+      },
+      {
+        "config_id": "E2_lr_0001",
+        "scenario": "E2-A",
+        "learning_rate": 0.0001,
+        "dropout": 0.0,
+        "weight_decay": 0.0,
+        "early_stop": false
+      },
+      {
+        "config_id": "E2_lr_001",
+        "scenario": "E2-C",
+        "learning_rate": 0.01,
+        "dropout": 0.0,
+        "weight_decay": 0.0,
+        "early_stop": false
+      },
+      {
+        "config_id": "E3_dropout",
+        "scenario": "E3-B",
+        "learning_rate": 0.001,
+        "dropout": 0.2,
+        "weight_decay": 0.0,
+        "early_stop": false
+      },
+      {
+        "config_id": "E3_weight_decay",
+        "scenario": "E3-C",
+        "learning_rate": 0.001,
+        "dropout": 0.0,
+        "weight_decay": 0.001,
+        "early_stop": false
+      },
+      {
+        "config_id": "E4_early_stopping",
+        "scenario": "E4-B",
+        "learning_rate": 0.001,
+        "dropout": 0.0,
+        "weight_decay": 0.0,
+        "early_stop": true
+      }
+    ]
+  }
+}

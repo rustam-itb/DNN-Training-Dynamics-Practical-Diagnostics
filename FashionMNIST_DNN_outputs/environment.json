@@ -1,0 +1,26 @@
+{
+  "utc_time": "2026-10-11T03:58:48.069875+00:00",
+  "python": "3.13.9",
+  "torch": "2.13.0",
+  "torchvision": "0.28.0",
+  "numpy": "2.3.5",
+  "pandas": "2.3.3",
+  "matplotlib": "3.10.6",
+  "sklearn": "1.7.2",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "cpu_count": 10,
+  "device": "mps",
+  "cuda_version": null,
+  "mps_available": true,
+  "dataset_format": "idx",
+  "input_checksums_sha256": {
+    "train-images-idx3-ubyte": "c59f468a2f672dc815687fe0f83887768d799fd8a3f3276145d20f83aa44d888",
+    "train-labels-idx1-ubyte": "bad3541b69d912435c50bb6ba87bec294ff4f6a2e1246121d8633921760443d9",
+    "t10k-images-idx3-ubyte": "5b4141f0afbad91edebe8549f8fcffe087ea10ca49f1dbef5c9a5cd8815ce37b",
+    "t10k-labels-idx1-ubyte": "0402a96d92fd2663957122ceb108a494c5af83dab82d92729df917d7dec38c34"
+  },
+  "deterministic_algorithms": "enabled, warn_only where supported",
+  "note": "Platform- and version-independent bitwise reproducibility is not guaranteed.",
+  "dataset_dir_name": "Fashion MNIST (original IDX files; not redistributed)"
+}
